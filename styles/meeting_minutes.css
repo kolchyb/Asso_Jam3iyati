@@ -1,0 +1,65 @@
+.report-title {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.meeting-info {
+    width: 100%;
+    margin: 20px auto;
+}
+
+.meeting-info .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.meeting-info .col-md-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0 15px;
+}
+
+.meeting-info-row {
+    display: flex;
+    margin-bottom: 25px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.meeting-info-label {
+    font-weight: bold;
+    min-width: 140px;
+    margin-left: 10px;
+}
+
+.meeting-info-value {
+    flex: 1;
+}
+
+/* Print styles */
+@media print {
+    .meeting-info-row {
+        font-size: 16pt;
+        margin-bottom: 30px;
+    }
+
+    .report-title {
+        font-size: 24pt;
+        margin-bottom: 40px;
+    }
+
+    .meeting-info {
+        page-break-inside: avoid;
+    }
+
+    /* Ensure full page width usage */
+    .container {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 20px !important;
+    }
+} 

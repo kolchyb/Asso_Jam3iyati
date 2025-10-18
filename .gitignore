@@ -1,0 +1,27 @@
+# Ignore Composer dependencies
+/vendor/
+
+# Ignore log files
+*.log
+
+# Ignore environment-specific files
+.env
+
+# Ignore database configuration and dumps
+config/db_connect.php
+associations_db.sql
+database.sql
+create_manage_members_table.sql
+/Accounts_3/accounting.db
+
+# Ignore Python virtual environment
+/Accounts_3/.venv/
+
+# Ignore user uploads
+/uploads/
+
+# Ignore IDE/editor-specific files
+.vscode/
+
+# Ignore TCPDF library (better managed with a dependency manager)
+/tcpdf/
